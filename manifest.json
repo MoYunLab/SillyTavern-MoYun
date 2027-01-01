@@ -1,0 +1,10 @@
+{
+  "display_name": "墨韵 · 文风工坊",
+  "loading_order": 80,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "MoYun",
+  "version": "0.1.0"
+}

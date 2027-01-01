@@ -1,0 +1,17 @@
+#moyun-panel{width:min(94vw,510px);max-height:90dvh;padding:0;border:1px solid var(--SmartThemeBorderColor,#8886);border-radius:16px;background:var(--SmartThemeBlurTintColor,#242428);color:var(--SmartThemeBodyColor,#eee);backdrop-filter:blur(35px);font:inherit;line-height:1.6;overflow:auto;overscroll-behavior:contain;margin:auto;text-align:left}
+#moyun-panel::backdrop{background:#0008}
+#moyun-panel [hidden]{display:none!important}
+#moyun-panel :is(header,footer,.my-row){display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#moyun-panel :is(header,footer){padding:10px 14px;background:#0002}
+#moyun-panel :is(header strong,footer button,.my-grow){flex:1;min-width:0;overflow-wrap:anywhere}
+#moyun-panel section{padding:14px;overflow-wrap:anywhere}
+#moyun-panel :is(button,input,textarea,select),#moyun-launch{color:inherit;font:inherit;background:#8882;border:1px solid #8887;border-radius:10px;min-height:44px;padding:8px;cursor:pointer;max-width:100%}
+#moyun-panel :is(textarea,input:not([type=checkbox])){display:block;width:100%;box-sizing:border-box;font-size:16px;cursor:text;margin:5px 0 12px}
+#moyun-panel input[type=checkbox]{width:22px;margin:0 6px;vertical-align:middle}
+#moyun-panel button.my-primary{background:var(--SmartThemeBodyColor,#eee);color:var(--SmartThemeBlurTintColor,#222);color:color-mix(in srgb,var(--SmartThemeBlurTintColor,#222) 99%,#000);font-weight:bold}
+#moyun-panel button:disabled{opacity:.45}
+#moyun-panel :is(article,details,pre){background:#8881;border:1px solid #8885;border-radius:12px;padding:12px;margin:10px 0}
+#moyun-panel pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;user-select:text}
+#moyun-panel small{display:block;opacity:.85;margin:6px 0;font-size:.88em}
+#moyun-panel summary{cursor:pointer;padding:4px 0}
+#moyun-panel output{display:block;padding:0 14px 10px;overflow-wrap:anywhere}
