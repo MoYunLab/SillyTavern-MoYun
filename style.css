@@ -15,3 +15,8 @@
 #moyun-panel small{display:block;opacity:.85;margin:6px 0;font-size:.88em}
 #moyun-panel summary{cursor:pointer;padding:4px 0}
 #moyun-panel output{display:block;padding:0 14px 10px;overflow-wrap:anywhere}
+#moyun-panel #my-api select{display:block;width:100%;margin:4px 0 12px;font-size:16px}
+#moyun-panel #my-api option{background:Canvas;color:CanvasText}
+#moyun-panel #my-api .menu_button{width:100%;min-height:44px;justify-content:center}
+#moyun-panel #my-api summary{font-weight:600}
+#moyun-panel #my-api-status{white-space:pre-line}
