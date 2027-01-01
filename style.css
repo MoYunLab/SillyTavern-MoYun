@@ -26,3 +26,10 @@
 #moyun-panel #my-resume:not(:empty){border-left:3px solid currentColor;padding-left:10px}
 #moyun-panel #my-picker{margin-top:10px;padding:8px;background:#8881;border-radius:10px;min-width:0}
 #moyun-panel #my-picker select{min-width:0;text-overflow:ellipsis;margin-bottom:0}
+#moyun-panel #my-reading select{display:block;width:100%;margin:4px 0 12px;font-size:16px}
+#moyun-panel #my-reading option{background:Canvas;color:CanvasText}
+#moyun-panel #my-chapters{max-height:32dvh;overflow:auto;overscroll-behavior:contain}
+#moyun-panel #my-chapters label{display:flex;align-items:center;min-height:44px;cursor:pointer;border-bottom:1px solid #8884;font-size:.93em}
+#moyun-panel #my-chapters input{flex:none}
+#moyun-panel #my-count{font-weight:600;padding:10px 8px;background:#8882;border-radius:8px}
+#moyun-panel #my-evidence{max-height:50dvh;overflow:auto}
