@@ -20,3 +20,9 @@
 #moyun-panel #my-api .menu_button{width:100%;min-height:44px;justify-content:center}
 #moyun-panel #my-api summary{font-weight:600}
 #moyun-panel #my-api-status{white-space:pre-line}
+#moyun-panel #my-pre summary{font-weight:600}
+#moyun-panel #my-pre textarea{min-height:155px;line-height:1.6}
+#moyun-panel #my-pre .my-row button{flex:1}
+#moyun-panel #my-resume:not(:empty){border-left:3px solid currentColor;padding-left:10px}
+#moyun-panel #my-picker{margin-top:10px;padding:8px;background:#8881;border-radius:10px;min-width:0}
+#moyun-panel #my-picker select{min-width:0;text-overflow:ellipsis;margin-bottom:0}
